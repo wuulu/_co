@@ -5,6 +5,5 @@
 10          | 寫出 nand2tetris 的組譯器 |   是 |   | [10](https://github.com/wuulu/_co/tree/main/06)
 11          | 寫出 nand2tetris 的虛擬機 | 是 |      |  [11](https://github.com/wuulu/_co/tree/main/07)[11-2](https://github.com/wuulu/_co/tree/main/08) | 
 12          | 寫出 nand2tetris 的 jack 語言編譯器 | 是 |  |  [12](https://github.com/wuulu/_co/tree/main/11) | 
-13          | nand2tetris 的 README | 是 |  | [13](
-https://github.com/wuulu/_co/blob/main/12/README.md) | 
+13          | nand2tetris 的 README | 是 |  | [13](https://github.com/wuulu/_co/blob/main/12/README.md) | 
 14 |         課程總結|是||[14](https://github.com/wuulu/_co/tree/main/14)
